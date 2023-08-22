@@ -4,7 +4,6 @@ function NewRequest() {
   const [title, setTitle] = useState("");
   const [description, setDescription] = useState("");
   const [isLoading, setIsLoading] = useState(false);
-  const [feedback, setFeedback] = useState<string | null>(null);
 
   const handleNewRequest = async () => {
     setIsLoading(true);
@@ -38,7 +37,6 @@ function NewRequest() {
       <button onClick={handleNewRequest} disabled={isLoading}>
         Submit Request
       </button>
-      {feedback && <div>Expert Feedback: {feedback}</div>}
     </div>
   );
 }

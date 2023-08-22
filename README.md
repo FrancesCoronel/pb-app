@@ -43,6 +43,13 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
+## Features
+
+- View request list
+- Make a new request
+- Automatically generate an AI generated expert comment when a new request is made
+- Store and retrieve requests and users
+
 ## Tech Stack
 
 - React (web library)
@@ -58,3 +65,17 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 - Lighthouse
 - Axe
+
+## Figma Link
+
+https://www.figma.com/file/lawVa6r7SchHoo6wjrqTDt/Prototyping-Engineer---Technical-Exercise?node-id=0%3A1&mode=dev
+
+## Todo
+
+- rewrite styling for components using Tailwind
+
+## Assumptions
+
+- user defines the priority of the request
+  - inkling that priority is based on number of upvotes
+- when user makes new request, then an expert bot will automatically submit feedback as a comment
