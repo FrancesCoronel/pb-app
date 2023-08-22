@@ -1,0 +1,1 @@
+export { SwmIconsOutlineWrapper } from "./SwmIconsOutlineWrapper";
