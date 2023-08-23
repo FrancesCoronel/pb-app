@@ -27,6 +27,10 @@ Become an active participant in the destiny of your community's finances.
 
 With Community Mate, you're not just a member; you're a decision-maker.
 
+## Architecture
+
+![Architecture](./system-architecture.png)
+
 ## Getting Started
 
 First, install the dependencies:
@@ -40,6 +44,8 @@ Then run the development server:
 ```bash
 npm run dev
 ```
+
+You're also going to need to have the API keys which you can find in the .env file. You can get the API keys from Supabase and OpenAI.
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
@@ -85,3 +91,11 @@ https://www.figma.com/file/lawVa6r7SchHoo6wjrqTDt/Prototyping-Engineer---Technic
 - no automated testing - it would have been great to test using Axe and Lighthouse at minimum
 - no unit testing or end to end testing - Cypress or Jest tests would have been recommended but definitely out of scope
 - no documentation of components - usually I'd love to use Storybook to document components, but I didn't have time to do so
+
+## Test Users
+
+- fvcproductions+user1@gmail.com
+- fvcproductions+user2@gmail.com
+- fvcproductions+user3@gmail.com
+
+password for all 3 are FH8Y63QRhUeMYXgC9XAN
