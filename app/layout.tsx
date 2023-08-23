@@ -13,6 +13,8 @@ export const metadata = {
     "Become an active participant in the destiny of your community's finances. With CommunityMate, you're not just a member; you're a decision-maker.",
 };
 
+export const dynamic = "force-dynamic";
+
 export default async function RootLayout({
   children,
 }: {
