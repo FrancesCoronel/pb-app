@@ -1,1 +1,0 @@
-export { RequestNoPic } from "./RequestNoPic";

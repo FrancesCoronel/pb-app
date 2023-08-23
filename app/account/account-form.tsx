@@ -1,11 +1,11 @@
 "use client";
 import { useCallback, useEffect, useState } from "react";
-import { Database } from "../database.types";
 import {
   Session,
   createClientComponentClient,
 } from "@supabase/auth-helpers-nextjs";
 import Avatar from "@/app/account/avatar";
+import { Database } from "@/app/types/supabase";
 
 export default function AccountForm({ session }: { session: Session | null }) {
   const supabase = createClientComponentClient<Database>();
@@ -21,7 +21,7 @@ export default function AccountForm({ session }: { session: Session | null }) {
       setLoading(true);
 
       let { data, error, status } = await supabase
-        .from("profiles")
+        .from("users")
         .select(`full_name, username, website, avatar_url`)
         .eq("id", user?.id)
         .single();
@@ -60,7 +60,7 @@ export default function AccountForm({ session }: { session: Session | null }) {
     try {
       setLoading(true);
 
-      let { error } = await supabase.from("profiles").upsert({
+      let { error } = await supabase.from("users").upsert({
         id: user?.id as string,
         full_name: fullname,
         username,

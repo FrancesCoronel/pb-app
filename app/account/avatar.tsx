@@ -1,9 +1,9 @@
 "use client";
 import React, { useEffect, useState } from "react";
-import { Database } from "../database.types";
 import { createClientComponentClient } from "@supabase/auth-helpers-nextjs";
 import Image from "next/image";
-type Profiles = Database["public"]["Tables"]["profiles"]["Row"];
+import { Database } from "@/app/types/supabase";
+import { Users } from "@/app/types/users";
 
 export default function Avatar({
   uid,
@@ -12,12 +12,12 @@ export default function Avatar({
   onUpload,
 }: {
   uid: string;
-  url: Profiles["avatar_url"];
+  url: Users["avatar_url"];
   size: number;
   onUpload: (url: string) => void;
 }) {
   const supabase = createClientComponentClient<Database>();
-  const [avatarUrl, setAvatarUrl] = useState<Profiles["avatar_url"]>(url);
+  const [avatarUrl, setAvatarUrl] = useState<Users["avatar_url"]>(url);
   const [uploading, setUploading] = useState(false);
 
   useEffect(() => {

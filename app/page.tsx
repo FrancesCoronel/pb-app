@@ -24,9 +24,9 @@ export default function Home() {
   return (
     <main className="flex min-h-screen flex-col items-center justify-between p-24">
       <PendingRequests />
-      {/* <div className="col-6 auth-widget">
+      <div className="col-6 auth-widget">
         <AuthForm />
-      </div> */}
+      </div>
     </main>
   );
 }

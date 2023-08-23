@@ -1,1 +1,0 @@
-export { SwmIconsOutline } from "./SwmIconsOutline";

@@ -5,6 +5,7 @@ import { Share } from "../../icons/Share";
 import { SwmIconsDuotoneArrowLeft } from "../../icons/SwmIconsDuotoneArrowLeft";
 import { SwmIconsOutlineEdit2 } from "../../icons/SwmIconsOutlineEdit2";
 import "./style.css";
+import Image from "next/image";
 
 export const RequestDetail = () => {
   return (
@@ -24,14 +25,20 @@ export const RequestDetail = () => {
               </div>
             </div>
             <p className="p">
-              We need a reliable transportation system from one coast to the other. Every time I need to visit family on
-              the other side of the island it takes FOREVER. We’re in 2023. We should have this by now.
+              We need a reliable transportation system from one coast to the
+              other. Every time I need to visit family on the other side of the
+              island it takes FOREVER. We’re in 2023. We should have this by
+              now.
             </p>
             <div className="request-meta">
-              <img className="icon-instance-node" alt="Mask group" src="/img/mask-group.png" />
+              <Image
+                className="icon-instance-node"
+                alt="Mask group"
+                src="/img/mask-group-1.png"
+              />
               <div className="frame-2">
                 <div className="text-wrapper-4">Beatrice F.</div>
-                <div className="text-wrapper-5">5 days • Transportation</div>
+                <div className="text-wrapper-5">5 days • Transportation</div>I
               </div>
             </div>
           </div>
@@ -64,13 +71,19 @@ export const RequestDetail = () => {
           <div className="overlap-group-2">
             <p className="text-wrapper-7">YES. Thank you for suggesting!</p>
             <div className="likes-reply">
-              <div className="element-likes-reply">8 Likes&nbsp;&nbsp;&nbsp;&nbsp;Reply</div>
+              <div className="element-likes-reply">
+                8 Likes&nbsp;&nbsp;&nbsp;&nbsp;Reply
+              </div>
             </div>
             <div className="comment-meta">
-              <img className="icon-instance-node" alt="Mask group" src="/img/mask-group-1.png" />
+              <Image
+                className="icon-instance-node"
+                alt="Mask group"
+                src="/img/mask-group-2.png"
+              />
               <div className="frame-2">
                 <div className="text-wrapper-8">Sukie K.</div>
-                <div className="text-wrapper-5">3 days</div>
+                <div className="text-wrapper-5">3 days</div>I
               </div>
             </div>
           </div>
@@ -84,17 +97,27 @@ export const RequestDetail = () => {
         <div className="overlap-wrapper">
           <div className="overlap-4">
             <p className="text-wrapper-7">
-              Yep, I agree with this. Not just for personal reasons, but I know that my coop would benefit from a way to
-              transport lumber from one side of the island to the other.
+              Yep, I agree with this. Not just for personal reasons, but I know
+              that my coop would benefit from a way to transport lumber from one
+              side of the island to the other.
             </p>
             <div className="element-likes-reply-wrapper">
-              <div className="element-likes-reply">4 Likes&nbsp;&nbsp;&nbsp;&nbsp;Reply</div>
+              <div className="element-likes-reply">
+                4 Likes&nbsp;&nbsp;&nbsp;&nbsp;Reply
+              </div>
             </div>
             <div className="comment-meta">
-              <img className="icon-instance-node" alt="Mask group" src="/img/mask-group-2.png" />
+              <Image
+                className="icon-instance-node"
+                alt="Mask group"
+                src="/img/mask-group-3.png"
+              />
               <div className="frame-2">
                 <div className="text-wrapper-8">Fernando H.</div>
-                <p className="text-wrapper-5">Just now • Transportation Council Member</p>
+                <p className="text-wrapper-5">
+                  Just now • Transportation Council Member
+                </p>
+                iI
               </div>
             </div>
           </div>

@@ -1,4 +1,4 @@
-import { RequestNoPic } from ".";
+import RequestNoPic from "@/app/components/RequestNoPic/RequestNoPic";
 
 export default {
   title: "Components/RequestNoPic",

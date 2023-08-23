@@ -1,14 +1,14 @@
 import React from "react";
-import { RequestNoPic } from "../../components/RequestNoPic";
-import { RequestWOptional } from "../../components/RequestWOptional";
-import { RequestWOptionalWrapper } from "../../components/RequestWOptionalWrapper";
-import { SwmIconsOutline } from "../../components/SwmIconsOutline";
-import { SwmIconsOutlineWrapper } from "../../components/SwmIconsOutlineWrapper";
 import { Filter } from "../../icons/Filter";
 import { Menu } from "../../icons/Menu";
 import { SwmIconsOutlineChevronDownSmall } from "../../icons/SwmIconsOutlineChevronDownSmall";
 import { SwmIconsOutlineSearch } from "../../icons/SwmIconsOutlineSearch";
 import "./style.css";
+import RequestWOptional from "@/app/components/RequestWOptional/RequestWOptional";
+import { SwmIconsOutline } from "@/app/components/SwmIconsOutline/SwmIconsOutline";
+import { SwmIconsOutlineWrapper } from "@/app/components/SwmIconsOutlineWrapper/SwmIconsOutlineWrapper";
+import { RequestNoPic } from "@/app/components/RequestNoPic/RequestNoPic";
+import { RequestWOptionalWrapper } from "@/app/components/RequestWOptionalWrapper/RequestWOptionalWrapper";
 
 export const PendingRequests = () => {
   return (
