@@ -11,7 +11,7 @@
   height: 640px;
   overflow-x: hidden;
   position: relative;
-  width: 360px;
+  width: 100%;
 }
 
 .request-detail .overlap {
@@ -21,7 +21,7 @@
   left: 0;
   position: absolute;
   top: 0;
-  width: 360px;
+  width: 100%;
 }
 
 .request-detail .suggest {
@@ -177,7 +177,7 @@
   left: 0;
   position: absolute;
   top: 211px;
-  width: 360px;
+  width: 100%;
 }
 
 .request-detail .element-upvotes {
@@ -226,7 +226,7 @@
   left: 0;
   position: absolute;
   top: 249px;
-  width: 360px;
+  width: 100%;
 }
 
 .request-detail .comment-2 {
@@ -269,7 +269,7 @@
   box-shadow: 0px 0.5px 0px #13222614;
   height: 113px;
   position: relative;
-  width: 360px;
+  width: 100%;
 }
 
 .request-detail .text-wrapper-7 {
@@ -342,7 +342,7 @@
   box-shadow: 0px -0.5px 0px #13222614;
   height: 72px;
   position: relative;
-  width: 360px;
+  width: 100%;
 }
 
 .request-detail .text-field {
@@ -393,7 +393,7 @@
   box-shadow: 0px 0.5px 0px #13222614;
   height: 149px;
   position: relative;
-  width: 360px;
+  width: 100%;
 }
 
 .request-detail .element-likes-reply-wrapper {

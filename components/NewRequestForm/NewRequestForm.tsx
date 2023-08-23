@@ -62,12 +62,12 @@ export default function NewRequestForm(props: Props) {
       // generate expert feedback using OpenAI
       const promptOverview =
         "Participatory Budgeting is a democratic process where community members directly decide how to allocate a portion of a public budget. In this app called Community Mate, members submit requests, which other members can discuss, upvote, and prioritize. Upon tapping a request, a detailed view opens, where members can further deliberate and optionally suggest modifications. The most supported and feasible requests are then opened up for project proposals to be deliberated on.";
-      const promptSpecific = `Given a request from a community member titled "${title}" with a description "${description}" with the cateegory of "${category}, provide expert feedback on the request as if you wanted the best for the community.`;
+      const promptSpecific = `Given a request from a community member titled "${title}" with a description "${description}" with the cateegory of "${category}, provide expert feedback on the request as if you wanted the best for the community. Please answer in full sentences that will not take up more than 60 tokens.`;
       const prompt = promptOverview + promptSpecific;
       const response = await openai.completions.create({
         model: "text-davinci-003",
         prompt: prompt,
-        max_tokens: 30,
+        max_tokens: 60,
       });
 
       const feedback = response.choices[0].text.trim();
