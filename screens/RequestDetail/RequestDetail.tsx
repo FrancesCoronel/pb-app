@@ -15,6 +15,9 @@ import Image from "next/image";
 import Link from "next/link";
 import "./style.css";
 import UserImage from "@/components/UserImage/UserImage";
+import { supabase } from "@/lib/supabase";
+import { useState } from "react";
+import { NewComment } from "@/types/comments";
 
 interface Props {
   request: ExistingRequest;
@@ -43,6 +46,42 @@ export default function RequestDetail(props: Props) {
         <div className="w-full p-[16px]">Loading request...</div>
       </div>
     );
+  }
+
+  const [success, setSuccess] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+
+  async function handleComment(event: React.ChangeEvent<HTMLTextAreaElement>) {
+    event.preventDefault();
+
+    console.log(event.target.value);
+
+    try {
+      // save comment to database
+      const commentData: NewComment = {
+        description: event.target.value,
+        request_id: id,
+        user_id,
+        likes: Math.random() * 100,
+        created_at: new Date().toISOString(),
+      };
+
+      const { data, error } = await supabase
+        .from("comments")
+        .insert([commentData])
+        .select();
+
+      // throw error if there is one
+      if (error) {
+        setSuccess(false);
+        throw new Error(error.message);
+      }
+    } catch (error) {
+      if (error instanceof Error) {
+        setError(error.message);
+        setSuccess(false);
+      }
+    }
   }
 
   return (
@@ -81,13 +120,9 @@ export default function RequestDetail(props: Props) {
         </div>
         <div className="overlap-group">
           <p className="element-upvotes">
-            <span className="span">133</span>
-            <span className="text-wrapper-6"> upvotes</span>
             <span className="span">{getUpvotesText(upvotes)}</span>
           </p>
           <p className="element-comments">
-            <span className="span">24</span>
-            <span className="text-wrapper-6"> comments</span>
             <span className="span">{getCommentsText(comments)}</span>
           </p>
         </div>
@@ -129,9 +164,17 @@ export default function RequestDetail(props: Props) {
           </div>
         </div>
         <div className="comment-text-field">
+          {success && (
+            <div className="mt-4 text-op-teal">Comment submitted!</div>
+          )}
+          {error && <div className="mt-4 text-red-500">{error}</div>}
           <div className="overlap-3">
-            <textarea className="text-field" placeholder="Write a comment" />
-            <div className="text-wrapper-9">Write a comment</div>
+            {/* update request with comment */}
+            <textarea
+              className="text-field"
+              placeholder="Write a comment"
+              onChange={handleComment}
+            />
           </div>
         </div>
         <div className="overlap-wrapper">

@@ -68,10 +68,11 @@ https://www.figma.com/file/lawVa6r7SchHoo6wjrqTDt/Prototyping-Engineer---Technic
 
 - [x] transform Figma mockup to React code
 - [x] setup database + user auth using Supabase
-- [ ] create components to support request list page, new request modal and request detail page
-- [ ] add ability to create new request
+- [x] create components to support request list page, new request modal and request detail page
+- [x] add ability to create new request
 - [ ] add ability for expert bot to automatically generate comment when new request is made
 - [ ] rewrite styling for components using Tailwind
+- [ ] clean up code so its more readable, DRY and modular
 
 ## Assumptions
 
@@ -81,5 +82,6 @@ https://www.figma.com/file/lawVa6r7SchHoo6wjrqTDt/Prototyping-Engineer---Technic
 
 ## Caveats
 
-- no testing
+- no automated testing - it would have been great to test using Axe and Lighthouse at minimum
+- no unit testing or end to end testing - Cypress or Jest tests would have been recommended but definitely out of scope
 - no documentation of components - usually I'd love to use Storybook to document components, but I didn't have time to do so

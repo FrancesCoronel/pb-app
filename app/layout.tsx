@@ -27,18 +27,20 @@ export default async function RootLayout({
   return (
     <html lang="en">
       <body>
-        <main className="min-h-screen bg-background flex flex-col items-center justify-center">
+        <main className="min-h-screen bg-op-teal flex flex-col items-center justify-center">
           <div className="w-full flex flex-col items-center">
             <div className="w-full max-w-4xl flex flex-col items-center p-3">
-              <div className="flex items-center gap-4 p-2">
+              <div className="flex items-center gap-4 p-2 text-black">
                 {user && <>Welcome, {user.email}!</>}
               </div>
-              <div className="flex items-center gap-4 p-2 mb-4">
-                <AccountButton />
-                <LogoutButton />
-              </div>
-              <div className="bg-white flex flex-row justify-center w-full relative">
-                <div className="bg-white h-[640px] overflow-y-scroll relative w-[360px] border-[2px] border-op-charcoal rounded-md">
+              {user && (
+                <div className="flex items-center gap-4 p-2 mb-4">
+                  <AccountButton />
+                  <LogoutButton />
+                </div>
+              )}
+              <div className="bg-white flex flex-row justify-center relative rounded-md">
+                <div className="bg-white h-[640px] overflow-y-scroll relative w-[360px] border-[5px] border-op-charcoal rounded-md">
                   {user ? children : <Login />}
                 </div>
               </div>

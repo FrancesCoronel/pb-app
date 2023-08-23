@@ -62,7 +62,7 @@ export default function NewRequestForm(props: Props) {
       // generate expert feedback using OpenAI
       const promptOverview =
         "Participatory Budgeting is a democratic process where community members directly decide how to allocate a portion of a public budget. In this app called Community Mate, members submit requests, which other members can discuss, upvote, and prioritize. Upon tapping a request, a detailed view opens, where members can further deliberate and optionally suggest modifications. The most supported and feasible requests are then opened up for project proposals to be deliberated on.";
-      const promptSpecific = `Given a request from a community member titled "${title}" with a description "${description}", provide expert feedback on the request as if you wanted the best for the community.`;
+      const promptSpecific = `Given a request from a community member titled "${title}" with a description "${description}" with the cateegory of "${category}, provide expert feedback on the request as if you wanted the best for the community.`;
       const prompt = promptOverview + promptSpecific;
       const openai = new OpenAI({
         apiKey: process.env.OPENAI_API_KEY,
@@ -84,7 +84,7 @@ export default function NewRequestForm(props: Props) {
             request_id: requestId,
             user_id: "40b77d44-7ea3-46ac-8eaa-21be595705ee", // always predefined expert user
             description: feedback,
-            likes: 0,
+            likes: Math.random() * 100,
           },
         ]);
 
@@ -200,7 +200,7 @@ export default function NewRequestForm(props: Props) {
           <div>
             <button
               type="submit"
-              className="px-4 py-2 bg-op-teal text-white rounded-md hover:bg-op-teal"
+              className="px-4 py-2 bg-op-teal text-white rounded-md hover:bg-op-charcoal"
             >
               Submit request
             </button>

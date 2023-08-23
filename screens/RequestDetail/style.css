@@ -354,6 +354,17 @@
   position: absolute;
   top: 16px;
   width: 328px;
+  color: var(--op-dark-gray);
+  font-family: "Roboto", Helvetica;
+  font-size: 14px;
+  font-weight: 400;
+  left: 28px px;
+  letter-spacing: 0;
+  line-height: normal;
+  position: absolute;
+  top: 15px;
+  white-space: nowrap;
+  padding: 10px;
 }
 
 .request-detail .text-wrapper-9 {

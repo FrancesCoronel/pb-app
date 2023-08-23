@@ -14,7 +14,7 @@ export default function Modal({ isOpen, onClose, children }: Props) {
       <div className="relative p-4 rounded-lg max-w-xl w-full">
         <button
           onClick={onClose}
-          className="absolute top-6 right-10 text-op-teal hover:underline text-3xl"
+          className="absolute top-6 right-10 text-op-teal hover:underline hover:text-op-charcoal text-3xl"
         >
           &times;
         </button>
