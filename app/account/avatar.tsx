@@ -1,9 +1,10 @@
 "use client";
-import React, { useEffect, useState } from "react";
+
+import { Database } from "@/types/supabase";
+import { Users } from "@/types/users";
 import { createClientComponentClient } from "@supabase/auth-helpers-nextjs";
 import Image from "next/image";
-import { Database } from "@/app/types/supabase";
-import { Users } from "@/app/types/users";
+import React, { useEffect, useState } from "react";
 
 export default function Avatar({
   uid,
@@ -78,24 +79,26 @@ export default function Avatar({
           height={size}
           src={avatarUrl}
           alt="Avatar"
-          className="avatar image"
+          className="avatar-image rounded-full object-cover"
           style={{ height: size, width: size }}
         />
       ) : (
         <div
-          className="avatar no-image"
+          className="avatar-no-image bg-gray-200 rounded-full"
           style={{ height: size, width: size }}
         />
       )}
-      <div style={{ width: size }}>
-        <label className="button primary block" htmlFor="single">
-          {uploading ? "Uploading ..." : "Upload"}
+      <div className="relative" style={{ width: size }}>
+        <label
+          className={`mt-4 py-2 px-4 bg-blue-600 text-white font-semibold rounded-md block cursor-pointer transition duration-300 text-sm w-full ${
+            uploading ? "opacity-50" : ""
+          }`}
+          htmlFor="single"
+        >
+          {uploading ? "Uploading new image ..." : "Upload new image"}
         </label>
         <input
-          style={{
-            visibility: "hidden",
-            position: "absolute",
-          }}
+          className="absolute inset-0 w-full h-full opacity-0 cursor-pointer"
           type="file"
           id="single"
           accept="image/*"

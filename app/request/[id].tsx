@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { useRouter } from "next/router";
 import { createClient } from "@supabase/supabase-js";
-import { RequestDetail } from "@/app/screens/RequestDetail/RequestDetail";
+import RequestDetail from "@/screens/RequestDetail/RequestDetail";
 
 const SUPABASE_URL = "YOUR_SUPABASE_URL";
 const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";
@@ -17,7 +17,7 @@ function RequestDetailRoute() {
     if (requestId) {
       async function fetchRequest() {
         const { data, error } = await supabase
-          .from("comments")
+          .from("requests")
           .select("*")
           .eq("id", requestId)
           .single();

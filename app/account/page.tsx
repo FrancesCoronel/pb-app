@@ -1,7 +1,7 @@
+import AccountForm from "@/app/account/AccountForm";
+import { Database } from "@/types/supabase";
 import { createServerComponentClient } from "@supabase/auth-helpers-nextjs";
 import { cookies } from "next/headers";
-import AccountForm from "./account-form";
-import { Database } from "@/app/types/supabase";
 
 export default async function Account() {
   const supabase = createServerComponentClient<Database>({ cookies });
