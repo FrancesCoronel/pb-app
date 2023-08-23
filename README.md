@@ -55,27 +55,31 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 - React (web library)
 - Next.js (web framework)
 - Tailwind CSS (styling)
-- Storybook (component library)
 - Anima (plugin for Figma to convert mockup to React code)
 - Figma (design mockups)
 - Supabase (database)
 - OpenAI GPT-3 (LLM)
 
-## Testing
-
-- Lighthouse
-- Axe
-
 ## Figma Link
 
 https://www.figma.com/file/lawVa6r7SchHoo6wjrqTDt/Prototyping-Engineer---Technical-Exercise?node-id=0%3A1&mode=dev
 
-## Todo
+## Tasks
 
-- rewrite styling for components using Tailwind
+- [x] transform Figma mockup to React code
+- [x] setup database + user auth using Supabase
+- [ ] create components to support request list page, new request modal and request detail page
+- [ ] add ability to create new request
+- [ ] add ability for expert bot to automatically generate comment when new request is made
+- [ ] rewrite styling for components using Tailwind
 
 ## Assumptions
 
 - user defines the priority of the request
   - inkling that priority is based on number of upvotes
-- when user makes new request, then an expert bot will automatically submit feedback as a comment
+- when user makes new request, then an expert bot called CommunityBot will automatically submit feedback as a comment
+
+## Caveats
+
+- no testing
+- no documentation of components - usually I'd love to use Storybook to document components, but I didn't have time to do so

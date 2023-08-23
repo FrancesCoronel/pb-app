@@ -11,10 +11,6 @@ export async function POST(request: Request) {
   const password = String(formData.get("password"));
   const supabase = createRouteHandlerClient({ cookies });
 
-  console.log("signup");
-  console.log(email);
-  console.log(password);
-
   const { error } = await supabase.auth.signUp({
     email,
     password,
@@ -22,9 +18,6 @@ export async function POST(request: Request) {
       emailRedirectTo: `${requestUrl.origin}/auth/callback`,
     },
   });
-
-  console.log("signup");
-  console.log(error);
 
   if (error) {
     return NextResponse.redirect(

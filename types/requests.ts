@@ -1,3 +1,4 @@
+import { Comments } from "@/types/comments";
 import { Database } from "@/types/supabase";
 
 export type Requests = Database["public"]["Tables"]["requests"]["Row"];
@@ -9,14 +10,16 @@ export interface NewRequest {
   category: RequestCategory;
   priority: RequestPriority;
   anonymous: boolean;
+  user_id: string;
 }
 
 export interface ExistingRequest extends NewRequest {
   id: string;
-  user_id: string;
   upvotes: number;
-  comments: [];
+  comments: Comments[];
 }
+
+export type RequestPriority = "Low" | "Medium" | "High";
 
 export type RequestCategory =
   | "Transportation"
@@ -29,8 +32,6 @@ export type RequestCategory =
   | "Arts & Culture"
   | "Economic & Business Support"
   | "Technology & Infrastructure";
-
-export type RequestPriority = "Low" | "Medium" | "High";
 
 /**
  * Transportation: Concerns routes, public transit, infrastructure, bike lanes, pedestrian paths, etc.

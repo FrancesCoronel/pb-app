@@ -108,7 +108,7 @@ export default function AccountForm({ session }: { session: Session | null }) {
         <button
           onClick={() => updateProfile({ fullname, avatar_url })}
           disabled={loading}
-          className={`w-full py-2 px-4 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-md transition duration-300 ${
+          className={`w-full py-2 px-4 bg-op-teal hover:bg-op-charcoal text-white font-semibold rounded-md transition duration-300 ${
             loading ? "opacity-50 cursor-not-allowed" : ""
           }`}
         >
@@ -117,7 +117,7 @@ export default function AccountForm({ session }: { session: Session | null }) {
       </div>
 
       <div>
-        <form action="/auth/signout" method="post">
+        <form action="/auth/logout" method="post">
           <button
             type="submit"
             className="w-full py-2 px-4 bg-gray-200 hover:bg-gray-300 text-op-charcoal font-semibold rounded-md transition duration-300"

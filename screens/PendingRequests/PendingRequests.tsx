@@ -5,15 +5,40 @@ import NewRequestForm from "@/components/NewRequestForm/NewRequestForm";
 import Request from "@/components/Request/Request";
 import { ExistingRequest } from "@/types/requests";
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Filter } from "../../icons/Filter";
 import { Menu } from "../../icons/Menu";
 import { SwmIconsOutlineChevronDownSmall } from "../../icons/SwmIconsOutlineChevronDownSmall";
 import { SwmIconsOutlineSearch } from "../../icons/SwmIconsOutlineSearch";
 import "./style.css";
+import { User } from "@supabase/supabase-js";
+import { supabase } from "@/lib/supabase";
 
-export default function PendingRequests() {
+interface Props {
+  user: User;
+}
+
+export default function PendingRequests(props: Props) {
   const [isModalOpen, setModalOpen] = useState(false);
+  const [requests, setRequests] = useState<ExistingRequest[]>([]);
+
+  async function loadRequests() {
+    const { data, error } = await supabase
+      .from("requests")
+      .select("*")
+      .order("created_at", { ascending: false });
+
+    if (error) {
+      console.error(error);
+      return [];
+    } else {
+      setRequests(data);
+    }
+  }
+
+  useEffect(() => {
+    loadRequests();
+  }, []);
 
   const handleOpenModal = () => {
     setModalOpen(true);
@@ -21,20 +46,6 @@ export default function PendingRequests() {
 
   const handleCloseModal = () => {
     setModalOpen(false);
-  };
-
-  const data: ExistingRequest = {
-    title: "Coast-to-coast transport",
-    description:
-      "We need a reliable transportation system from one coast to the other. Every time I need to visit family on the other side of the island it takes FOREVER…",
-    category: "Transportation",
-    priority: "High",
-    anonymous: false,
-    created_at: "2023-08-20T00:00:00.000Z",
-    user_id: "5fd5b2ca-a864-446b-89f2-924bade3510b",
-    id: "5fd5b2ca-a864-446b-89f2-sdsss",
-    upvotes: 133,
-    comments: [],
   };
 
   return (
@@ -70,14 +81,16 @@ export default function PendingRequests() {
         </Link>
         {/* Requests */}
         <div className="overlap">
-          <Request request={data} />
+          {requests.map((request) => (
+            <Request request={request} key={request.id} />
+          ))}
         </div>
         <button className="make-a-request" onClick={handleOpenModal}>
           <div className="text-wrapper-20">Make a request</div>
         </button>
         {/* Make a request */}
         <Modal isOpen={isModalOpen} onClose={handleCloseModal}>
-          <NewRequestForm />
+          <NewRequestForm user={props.user} />
         </Modal>
       </div>
     </div>

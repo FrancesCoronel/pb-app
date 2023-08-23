@@ -1,43 +1,80 @@
+import { useProfile } from "@/hooks/useProfile";
 import { ArrowUp } from "@/icons/ArrowUp";
 import { Comment } from "@/icons/Comment";
 import { Share } from "@/icons/Share";
 import { SwmIconsDuotoneArrowLeft } from "@/icons/SwmIconsDuotoneArrowLeft";
 import { SwmIconsOutlineEdit2 } from "@/icons/SwmIconsOutlineEdit2";
+import {
+  getCommentsText,
+  getName,
+  getUpvotesText,
+  timeAgo,
+} from "@/lib/helpers";
+import { ExistingRequest } from "@/types/requests";
 import Image from "next/image";
+import Link from "next/link";
 import "./style.css";
+import UserImage from "@/components/UserImage/UserImage";
 
-export default function RequestDetail() {
+interface Props {
+  request: ExistingRequest;
+}
+
+export default function RequestDetail(props: Props) {
+  const {
+    id,
+    title,
+    description,
+    category,
+    priority,
+    anonymous,
+    created_at,
+    user_id,
+    upvotes,
+    comments,
+  } = props.request;
+
+  const { loading, avatar_url, fullname } = useProfile(user_id);
+
+  if (loading) {
+    // return loading spinner in tailwind
+    return (
+      <div className="bg-white shadow-sm relative">
+        <div className="w-full p-[16px]">Loading request...</div>
+      </div>
+    );
+  }
+
   return (
-    <div className="request-detail">
+    <div className="request-detail" key={id}>
       <div className="div">
         <div className="overlap">
-          <div className="suggest">
+          <Link href="/" className="z-20 absolute">
+            <SwmIconsDuotoneArrowLeft className="back-arrow" />
+          </Link>
+          <Link className="suggest" href="#">
             <SwmIconsOutlineEdit2 className="icon-instance-node" />
             <div className="text-wrapper">Suggest</div>
-          </div>
-          <SwmIconsDuotoneArrowLeft className="back-arrow" />
+          </Link>
           <div className="request">
             <div className="request-title">
-              <div className="text-wrapper-2">Coast-to-coast transport</div>
+              <div className="text-wrapper-2">{title}</div>
               <div className="frame">
-                <div className="text-wrapper-3">High</div>
+                <div className="text-wrapper-3">{priority}</div>
               </div>
             </div>
-            <p className="p">
-              We need a reliable transportation system from one coast to the
-              other. Every time I need to visit family on the other side of the
-              island it takes FOREVER. We’re in 2023. We should have this by
-              now.
-            </p>
+            <p className="p">{description}</p>
             <div className="request-meta">
-              <Image
-                className="icon-instance-node"
-                alt="Mask group"
-                src="/img/mask-group-1.png"
-              />
+              {!anonymous && avatar_url && (
+                <UserImage url={avatar_url} size={24} />
+              )}
               <div className="frame-2">
-                <div className="text-wrapper-4">Beatrice F.</div>
-                <div className="text-wrapper-5">5 days • Transportation</div>I
+                <div className="text-wrapper-4">
+                  {fullname && getName(fullname, anonymous)}
+                </div>
+                <div className="text-wrapper-5">
+                  {timeAgo(created_at)} • {category}
+                </div>
               </div>
             </div>
           </div>
@@ -46,25 +83,27 @@ export default function RequestDetail() {
           <p className="element-upvotes">
             <span className="span">133</span>
             <span className="text-wrapper-6"> upvotes</span>
+            <span className="span">{getUpvotesText(upvotes)}</span>
           </p>
           <p className="element-comments">
             <span className="span">24</span>
             <span className="text-wrapper-6"> comments</span>
+            <span className="span">{getCommentsText(comments)}</span>
           </p>
         </div>
         <div className="overlap-2">
-          <div className="comment-2">
+          <Link className="comment-2" href="#">
             <Comment className="icon-instance-node" />
             <div className="text-wrapper">Comment</div>
-          </div>
-          <div className="share-2">
+          </Link>
+          <Link className="share-2" href="#">
             <Share className="icon-instance-node" />
             <div className="text-wrapper">Share</div>
-          </div>
-          <div className="upvote">
+          </Link>
+          <Link className="upvote" href="#">
             <ArrowUp className="icon-instance-node" />
             <div className="text-wrapper">Upvote</div>
-          </div>
+          </Link>
         </div>
         <div className="overlap-group-wrapper">
           <div className="overlap-group-2">
@@ -79,6 +118,8 @@ export default function RequestDetail() {
                 className="icon-instance-node"
                 alt="Mask group"
                 src="/img/mask-group-2.png"
+                width="24"
+                height="24"
               />
               <div className="frame-2">
                 <div className="text-wrapper-8">Sukie K.</div>
@@ -89,7 +130,7 @@ export default function RequestDetail() {
         </div>
         <div className="comment-text-field">
           <div className="overlap-3">
-            <div className="text-field" />
+            <textarea className="text-field" placeholder="Write a comment" />
             <div className="text-wrapper-9">Write a comment</div>
           </div>
         </div>
@@ -110,13 +151,14 @@ export default function RequestDetail() {
                 className="icon-instance-node"
                 alt="Mask group"
                 src="/img/mask-group-3.png"
+                width="24"
+                height="24"
               />
               <div className="frame-2">
                 <div className="text-wrapper-8">Fernando H.</div>
                 <p className="text-wrapper-5">
                   Just now • Transportation Council Member
                 </p>
-                iI
               </div>
             </div>
           </div>

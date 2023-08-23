@@ -90,7 +90,7 @@ export default function Avatar({
       )}
       <div className="relative" style={{ width: size }}>
         <label
-          className={`mt-4 py-2 px-4 bg-blue-600 text-white font-semibold rounded-md block cursor-pointer transition duration-300 text-sm w-full ${
+          className={`mt-4 py-2 px-4 bg-op-teal text-white font-semibold rounded-md block cursor-pointer transition duration-300 text-sm w-full ${
             uploading ? "opacity-50" : ""
           }`}
           htmlFor="single"
