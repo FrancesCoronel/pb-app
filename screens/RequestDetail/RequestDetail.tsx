@@ -87,6 +87,26 @@ export default function RequestDetail(props: Props) {
     }
   }
 
+  async function handleUpvote() {
+    try {
+      // save comment to database
+      const { data, error } = await supabase
+        .from("requests")
+        .update({ upvotes: upvotes + 1 })
+        .eq("id", id)
+        .select();
+
+      if (error) {
+        throw new Error(error.message);
+      }
+    } catch (error) {
+      if (error instanceof Error) {
+        setError(error.message);
+        setSuccess(false);
+      }
+    }
+  }
+
   if (profileLoading && commentsLoading) {
     // return loading spinner in tailwind
     return (
@@ -147,10 +167,10 @@ export default function RequestDetail(props: Props) {
             <Share className="icon-instance-node" />
             <div className="text-wrapper">Share</div>
           </Link>
-          <Link className="upvote" href="#">
+          <button className="upvote" onClick={handleUpvote}>
             <ArrowUp className="icon-instance-node" />
             <div className="text-wrapper">Upvote</div>
-          </Link>
+          </button>
         </div>
         {rawComments && (
           <div className="overlap-wrapper">
@@ -160,15 +180,16 @@ export default function RequestDetail(props: Props) {
           </div>
         )}
         <div className="comment-text-field">
-          <div className="overlap-3">
+          <div className="overlap-3 mb-4">
             {/* update request with comment */}
             <textarea
+              minLength={15}
               className="text-field"
               placeholder="Write a comment"
               onChange={(e) => setComment(e.target.value)}
             />
             <button
-              className="comment-button bg-op-teal rounded text-white text-sm mb-4"
+              className="comment-button bg-op-teal rounded text-white text-sm"
               onClick={createComment}
             >
               Comment

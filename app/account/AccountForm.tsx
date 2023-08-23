@@ -1,11 +1,13 @@
 "use client";
 
 import Avatar from "@/app/account/Avatar";
+import { SwmIconsDuotoneArrowLeft } from "@/icons/SwmIconsDuotoneArrowLeft";
 import { Database } from "@/types/supabase";
 import {
   Session,
   createClientComponentClient,
 } from "@supabase/auth-helpers-nextjs";
+import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 
 export default function AccountForm({ session }: { session: Session | null }) {
@@ -70,6 +72,9 @@ export default function AccountForm({ session }: { session: Session | null }) {
 
   return (
     <div className="form-widget bg-white p-8 rounded-lg shadow-md space-y-6">
+      <Link href="/" className="z-20 absolute">
+        <SwmIconsDuotoneArrowLeft className="back-arrow" />
+      </Link>
       <Avatar
         uid={user!.id}
         url={avatar_url}

@@ -89,8 +89,6 @@ export default function NewRequestForm(props: Props) {
           },
         ]);
 
-      console.log(commentData);
-
       if (feedbackError) {
         setSuccess(false);
         throw new Error(feedbackError.message);

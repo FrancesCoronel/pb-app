@@ -33,12 +33,6 @@ export default function Request(props: Props) {
 
   const { loading, avatar_url, fullname } = useProfile(user_id);
 
-  // handle upvote by updating the record in supabase
-  // limit upvote to once per user
-  const handleUpvote = () => {
-    console.log("upvote");
-  };
-
   if (loading) {
     return (
       <div className="bg-white shadow-sm relative">
@@ -75,15 +69,12 @@ export default function Request(props: Props) {
             <p className="text-op-dark-gray leading-6">{description}</p>
           </Link>
           <div className="flex gap-4">
-            <button
-              onClick={handleUpvote}
-              className="flex items-center space-x-1"
-            >
+            <Link href="#" className="flex items-center space-x-1">
               <SwmIconsOutlineArrowUpSmall3 className="h-6 w-6" />
               <div className="text-op-teal text-base leading-6 whitespace-nowrap">
                 {getUpvotesText(upvotes)}
               </div>
-            </button>
+            </Link>
             <Link href="#" className="flex items-center space-x-1">
               <SwmIconsOutlineMessageCircle3 className="h-6 w-6" />
               <div className="text-op-teal text-base leading-6 whitespace-nowrap">

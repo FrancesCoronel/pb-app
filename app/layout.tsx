@@ -42,7 +42,7 @@ export default async function RootLayout({
                 </div>
               )}
               <div className="bg-white flex flex-row justify-center relative rounded-md">
-                <div className="bg-white h-[650px] overflow-y-scroll relative w-[400px] border-[5px] border-op-charcoal rounded-md">
+                <div className="bg-white h-[650px] overflow-y-scroll relative w-[370px] border-[5px] border-op-charcoal rounded-md">
                   {user ? children : <Login />}
                 </div>
               </div>

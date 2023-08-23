@@ -9,7 +9,6 @@
 .request-detail .div {
   background-color: #ffffff;
   height: 640px;
-  overflow-x: hidden;
   position: relative;
   width: 100%;
 }
@@ -64,7 +63,6 @@
   left: 16px;
   position: absolute;
   top: 25px;
-  width: 330px;
 }
 
 .request-detail .request-title {
@@ -96,7 +94,6 @@
   border-radius: 4px;
   display: inline-flex;
   flex: 0 0 auto;
-  overflow: hidden;
   padding: 4px;
   position: relative;
 }
@@ -122,9 +119,9 @@
   left: 0;
   letter-spacing: 0;
   line-height: 21px;
-  position: absolute;
+  position: relative;
   top: 85px;
-  width: 328px;
+  width: 100%;
 }
 
 .request-detail .request-meta {
@@ -175,7 +172,7 @@
   box-shadow: 0px 0.5px 0px #13222614;
   height: 37px;
   left: 0;
-  position: absolute;
+  position: relative;
   top: 211px;
   width: 100%;
 }
@@ -261,7 +258,6 @@
   left: 0;
   position: absolute;
   top: 439px;
-  width: 362px;
 }
 
 .request-detail .overlap-group-2 {
@@ -280,9 +276,9 @@
   left: 16px;
   letter-spacing: 0;
   line-height: 18px;
-  position: absolute;
+  position: relative;
   top: 53px;
-  width: 328px;
+  width: 90%;
 }
 
 .request-detail .likes-reply {
@@ -331,10 +327,9 @@
 
 .request-detail .comment-text-field {
   height: 72px;
-  left: 0;
+  left: 20px;
   position: absolute;
   top: 525px;
-  width: 362px;
 }
 
 .request-detail .overlap-3 {
@@ -343,14 +338,16 @@
   height: 72px;
   position: relative;
   width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
 }
 
 .request-detail .text-field {
   border: 1px solid;
   border-color: var(--op-dark-gray);
   border-radius: 4px;
-  height: 40px;
-  width: 328px;
   color: var(--op-dark-gray);
   font-family: "Roboto", Helvetica;
   font-size: 14px;
@@ -359,12 +356,11 @@
   line-height: normal;
   white-space: nowrap;
   padding: 10px;
-  margin: 12px 12px 0 12px;
+  width: 220px;
 }
 
 .request-detail .comment-button {
   padding: 10px;
-  margin: 0 12px 12px 12px;
 }
 
 .request-detail .text-wrapper-9 {
@@ -385,7 +381,7 @@
   left: 0;
   position: absolute;
   top: 289px;
-  width: 362px;
+  width: 100%;
 }
 
 .request-detail .overlap-4 {
@@ -401,6 +397,6 @@
   display: inline-flex;
   gap: 2px;
   left: 16px;
-  position: absolute;
-  top: 115px;
+  position: relative;
+  bottom: -40%;
 }
