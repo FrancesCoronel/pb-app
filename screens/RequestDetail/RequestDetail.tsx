@@ -135,7 +135,7 @@ export default function RequestDetail(props: Props) {
             <span className="span">{getUpvotesText(upvotes)}</span>
           </p>
           <p className="element-comments">
-            <span className="span">{getCommentsText(comments)}</span>
+            <span className="span">{getCommentsText(rawComments)}</span>
           </p>
         </div>
         <div className="overlap-2">

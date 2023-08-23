@@ -40,7 +40,6 @@ export interface Database {
         Row: {
           anonymous: boolean | null
           category: string
-          comment_ids: string[] | null
           created_at: string
           description: string
           id: string
@@ -53,7 +52,6 @@ export interface Database {
         Insert: {
           anonymous?: boolean | null
           category: string
-          comment_ids?: string[] | null
           created_at?: string
           description: string
           id?: string
@@ -66,7 +64,6 @@ export interface Database {
         Update: {
           anonymous?: boolean | null
           category?: string
-          comment_ids?: string[] | null
           created_at?: string
           description?: string
           id?: string
