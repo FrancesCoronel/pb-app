@@ -11,11 +11,11 @@ export interface NewRequest {
   priority: RequestPriority;
   anonymous: boolean;
   user_id: string;
+  upvotes: number; // Random number
 }
 
 export interface ExistingRequest extends NewRequest {
   id: string;
-  upvotes: number;
   comments: Comments[];
 }
 

@@ -64,3 +64,8 @@ export const getUpvotesText = (upvotes: number) => {
   const numUpvotesText = upvotes > 1 || numUpvotes === 0 ? "upvotes" : "upvote";
   return `${numUpvotes} ${numUpvotesText}`;
 };
+
+// get random number
+export const getRandomNumber = () => {
+  return Math.floor(Math.random() * 100);
+};

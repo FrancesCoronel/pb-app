@@ -15,6 +15,7 @@ export default function UserImage({
 }) {
   const supabase = createClientComponentClient<Database>();
   const [avatarUrl, setAvatarUrl] = useState<Users["avatar_url"]>("");
+  const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {
     async function downloadImage(path: string) {
@@ -30,6 +31,7 @@ export default function UserImage({
 
         const url = URL.createObjectURL(data);
         setAvatarUrl(url);
+        setLoaded(true);
       } catch (error) {
         console.log("Error downloading image: ", error);
       }
@@ -40,7 +42,7 @@ export default function UserImage({
 
   return (
     <div className="transition-all">
-      {avatarUrl ? (
+      {loaded && avatarUrl ? (
         <Image
           width={size}
           height={size}

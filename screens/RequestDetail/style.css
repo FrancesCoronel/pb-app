@@ -333,7 +333,7 @@
   height: 72px;
   left: 0;
   position: absolute;
-  top: 568px;
+  top: 525px;
   width: 362px;
 }
 
@@ -350,21 +350,21 @@
   border-color: var(--op-dark-gray);
   border-radius: 4px;
   height: 40px;
-  left: 16px;
-  position: absolute;
-  top: 16px;
   width: 328px;
   color: var(--op-dark-gray);
   font-family: "Roboto", Helvetica;
   font-size: 14px;
   font-weight: 400;
-  left: 28px px;
   letter-spacing: 0;
   line-height: normal;
-  position: absolute;
-  top: 15px;
   white-space: nowrap;
   padding: 10px;
+  margin: 12px 12px 0 12px;
+}
+
+.request-detail .comment-button {
+  padding: 10px;
+  margin: 0 12px 12px 12px;
 }
 
 .request-detail .text-wrapper-9 {

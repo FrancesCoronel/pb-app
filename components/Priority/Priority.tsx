@@ -6,8 +6,28 @@ interface Props {
 
 export default function Priority(props: Props) {
   return (
-    <div className="py-1 px-2 bg-gradient-to-r from-white to-white bg-opacity-48 bg-[#aab0b1] rounded-md">
-      <div className="text-sm text-op-black">{props.priority}</div>
+    <div
+      className="ml-[6px] p-[4px] rounded-md"
+      style={
+        props.priority === "Low"
+          ? {
+              background:
+                "linear-gradient(0deg, rgba(255, 255, 255, 0.48) 0%, rgba(255, 255, 255, 0.48) 100%), #AAB0B1",
+            }
+          : props.priority === "Medium"
+          ? {
+              background:
+                "linear-gradient(0deg, rgba(255, 255, 255, 0.48) 0%, rgba(255, 255, 255, 0.48) 100%), #F2B705",
+            }
+          : props.priority === "High"
+          ? {
+              background:
+                "linear-gradient(0deg, rgba(255, 255, 255, 0.48) 0%, rgba(255, 255, 255, 0.48) 100%), #F24405",
+            }
+          : { background: "#00b4b6" }
+      }
+    >
+      <div className="text-xs text-op-black">{props.priority}</div>
     </div>
   );
 }
