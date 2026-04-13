@@ -1,0 +1,402 @@
+.request-detail {
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  width: 100%;
+}
+
+.request-detail .div {
+  background-color: #ffffff;
+  height: 640px;
+  position: relative;
+  width: 100%;
+}
+
+.request-detail .overlap {
+  background-color: #ffffff;
+  box-shadow: 0px 0.5px 0px #13222614;
+  height: 210px;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+.request-detail .suggest {
+  align-items: center;
+  display: inline-flex;
+  gap: 4px;
+  left: 265px;
+  position: absolute;
+  top: 29px;
+}
+
+.request-detail .icon-instance-node {
+  height: 24px !important;
+  position: relative !important;
+  width: 24px !important;
+}
+
+.request-detail .text-wrapper {
+  color: var(--op-teal);
+  font-family: "Roboto", Helvetica;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 21px;
+  position: relative;
+  white-space: nowrap;
+  width: fit-content;
+}
+
+.request-detail .back-arrow {
+  height: 24px !important;
+  left: 16px !important;
+  position: absolute !important;
+  top: 29px !important;
+  width: 24px !important;
+}
+
+.request-detail .request {
+  height: 169px;
+  left: 16px;
+  position: absolute;
+  top: 25px;
+}
+
+.request-detail .request-title {
+  align-items: center;
+  display: inline-flex;
+  gap: 8px;
+  justify-content: center;
+  left: 0;
+  position: absolute;
+  top: 47px;
+}
+
+.request-detail .text-wrapper-2 {
+  color: var(--op-black);
+  font-family: "Roboto", Helvetica;
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: normal;
+  margin-top: -0.5px;
+  position: relative;
+  white-space: nowrap;
+  width: fit-content;
+}
+
+.request-detail .frame {
+  align-items: flex-start;
+  background-color: #ffffff7a;
+  border-radius: 4px;
+  display: inline-flex;
+  flex: 0 0 auto;
+  padding: 4px;
+  position: relative;
+}
+
+.request-detail .text-wrapper-3 {
+  color: var(--op-black);
+  font-family: "Roboto", Helvetica;
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: normal;
+  margin-top: -1px;
+  position: relative;
+  white-space: nowrap;
+  width: fit-content;
+}
+
+.request-detail .p {
+  color: var(--op-charcoal);
+  font-family: "Roboto", Helvetica;
+  font-size: 14px;
+  font-weight: 400;
+  left: 0;
+  letter-spacing: 0;
+  line-height: 21px;
+  position: relative;
+  top: 85px;
+  width: 100%;
+}
+
+.request-detail .request-meta {
+  align-items: center;
+  display: inline-flex;
+  gap: 8px;
+  left: 32px;
+  position: absolute;
+  top: 0;
+}
+
+.request-detail .frame-2 {
+  align-items: flex-start;
+  display: inline-flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  gap: 4px;
+  position: relative;
+}
+
+.request-detail .text-wrapper-4 {
+  color: var(--op-charcoal);
+  font-family: "Roboto", Helvetica;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: normal;
+  margin-top: -1px;
+  position: relative;
+  white-space: nowrap;
+  width: fit-content;
+}
+
+.request-detail .text-wrapper-5 {
+  color: var(--op-dark-gray);
+  font-family: "Roboto", Helvetica;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: normal;
+  position: relative;
+  white-space: nowrap;
+  width: fit-content;
+}
+
+.request-detail .overlap-group {
+  background-color: #ffffff;
+  box-shadow: 0px 0.5px 0px #13222614;
+  height: 37px;
+  left: 0;
+  position: relative;
+  top: 211px;
+  width: 100%;
+}
+
+.request-detail .element-upvotes {
+  color: var(--op-charcoal);
+  font-family: "Roboto", Helvetica;
+  font-size: 14px;
+  font-weight: 400;
+  left: 16px;
+  letter-spacing: 0;
+  line-height: 21px;
+  position: absolute;
+  top: 7px;
+  white-space: nowrap;
+}
+
+.request-detail .span {
+  font-weight: 700;
+}
+
+.request-detail .text-wrapper-6 {
+  color: #3a4649;
+  font-family: "Roboto", Helvetica;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 21px;
+}
+
+.request-detail .element-comments {
+  color: var(--op-charcoal);
+  font-family: "Roboto", Helvetica;
+  font-size: 14px;
+  font-weight: 400;
+  left: 109px;
+  letter-spacing: 0;
+  line-height: 21px;
+  position: absolute;
+  top: 7px;
+  white-space: nowrap;
+}
+
+.request-detail .overlap-2 {
+  background-color: #ffffff;
+  box-shadow: 0px 0.5px 0px #13222614;
+  height: 39px;
+  left: 0;
+  position: absolute;
+  top: 249px;
+  width: 100%;
+}
+
+.request-detail .comment-2 {
+  align-items: center;
+  display: inline-flex;
+  gap: 4px;
+  left: 139px;
+  position: absolute;
+  top: 7px;
+}
+
+.request-detail .share-2 {
+  align-items: center;
+  display: inline-flex;
+  gap: 4px;
+  left: 280px;
+  position: absolute;
+  top: 7px;
+}
+
+.request-detail .upvote {
+  align-items: center;
+  display: inline-flex;
+  gap: 4px;
+  left: 16px;
+  position: absolute;
+  top: 7px;
+}
+
+.request-detail .overlap-group-wrapper {
+  height: 113px;
+  left: 0;
+  position: absolute;
+  top: 439px;
+}
+
+.request-detail .overlap-group-2 {
+  background-color: #ffffff;
+  box-shadow: 0px 0.5px 0px #13222614;
+  height: 113px;
+  position: relative;
+  width: 100%;
+}
+
+.request-detail .text-wrapper-7 {
+  color: var(--op-charcoal);
+  font-family: "Roboto", Helvetica;
+  font-size: 12px;
+  font-weight: 400;
+  left: 16px;
+  letter-spacing: 0;
+  line-height: 18px;
+  position: relative;
+  top: 53px;
+  width: 90%;
+}
+
+.request-detail .likes-reply {
+  align-items: center;
+  display: inline-flex;
+  gap: 2px;
+  left: 16px;
+  position: absolute;
+  top: 79px;
+}
+
+.request-detail .element-likes-reply {
+  color: var(--op-teal);
+  font-family: "Roboto", Helvetica;
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 18px;
+  margin-top: -1px;
+  position: relative;
+  white-space: nowrap;
+  width: fit-content;
+}
+
+.request-detail .comment-meta {
+  align-items: center;
+  display: inline-flex;
+  gap: 8px;
+  left: 16px;
+  position: absolute;
+  top: 15px;
+}
+
+.request-detail .text-wrapper-8 {
+  color: var(--op-charcoal);
+  font-family: "Roboto", Helvetica;
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: normal;
+  margin-top: -1px;
+  position: relative;
+  white-space: nowrap;
+  width: fit-content;
+}
+
+.request-detail .comment-text-field {
+  height: 72px;
+  left: 20px;
+  position: absolute;
+  top: 525px;
+}
+
+.request-detail .overlap-3 {
+  background-color: #ffffff;
+  box-shadow: 0px -0.5px 0px #13222614;
+  height: 72px;
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.request-detail .text-field {
+  border: 1px solid;
+  border-color: var(--op-dark-gray);
+  border-radius: 4px;
+  color: var(--op-dark-gray);
+  font-family: "Roboto", Helvetica;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+  padding: 10px;
+  width: 220px;
+}
+
+.request-detail .comment-button {
+  padding: 10px;
+}
+
+.request-detail .text-wrapper-9 {
+  color: var(--op-dark-gray);
+  font-family: "Roboto", Helvetica;
+  font-size: 14px;
+  font-weight: 400;
+  left: 28px;
+  letter-spacing: 0;
+  line-height: normal;
+  position: absolute;
+  top: 29px;
+  white-space: nowrap;
+}
+
+.request-detail .overlap-wrapper {
+  height: 149px;
+  left: 0;
+  position: absolute;
+  top: 289px;
+  width: 100%;
+}
+
+.request-detail .overlap-4 {
+  background-color: #ffffff;
+  box-shadow: 0px 0.5px 0px #13222614;
+  height: 149px;
+  position: relative;
+  width: 100%;
+}
+
+.request-detail .element-likes-reply-wrapper {
+  align-items: center;
+  display: inline-flex;
+  gap: 2px;
+  left: 16px;
+  position: relative;
+  bottom: -40%;
+}

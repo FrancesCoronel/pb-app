@@ -1,0 +1,1 @@
+export { SwmIconsOutlineMessageCircle } from "./SwmIconsOutlineMessageCircle";

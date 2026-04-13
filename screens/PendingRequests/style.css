@@ -1,0 +1,220 @@
+.pending-requests {
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  width: 100%;
+  position: relative;
+}
+
+.pending-requests .div-2 {
+  background-color: #ffffff;
+  height: 640px;
+  overflow: scroll;
+  position: relative;
+  width: 100%;
+  border-radius: 4px;
+}
+
+.pending-requests .recent {
+  height: 35px;
+  left: 0;
+  position: absolute;
+  top: 79px;
+  width: 92px;
+}
+
+.pending-requests .selected-state {
+  background-color: var(--gray-1);
+  height: 2px;
+  left: 0;
+  position: absolute;
+  top: 33px;
+  width: 90px;
+}
+
+.pending-requests .text-wrapper-15 {
+  color: var(--op-charcoal);
+  font-family: "Roboto", Helvetica;
+  font-size: 14px;
+  font-weight: 500;
+  left: 23px;
+  letter-spacing: 0;
+  line-height: normal;
+  position: absolute;
+  text-align: center;
+  top: 0;
+  white-space: nowrap;
+}
+
+.pending-requests .text-wrapper-16 {
+  color: var(--op-charcoal);
+  font-family: "Roboto", Helvetica;
+  font-size: 14px;
+  font-weight: 400;
+  left: 109px;
+  letter-spacing: 0;
+  line-height: normal;
+  position: absolute;
+  text-align: center;
+  top: 78px;
+  white-space: nowrap;
+}
+
+.pending-requests .text-wrapper-17 {
+  color: var(--op-charcoal);
+  font-family: "Roboto", Helvetica;
+  font-size: 14px;
+  font-weight: 400;
+  left: 201px;
+  letter-spacing: 0;
+  line-height: normal;
+  position: absolute;
+  text-align: center;
+  top: 78px;
+  white-space: nowrap;
+}
+
+.pending-requests .text-wrapper-18 {
+  color: var(--op-charcoal);
+  font-family: "Roboto", Helvetica;
+  font-size: 14px;
+  font-weight: 400;
+  left: 284px;
+  letter-spacing: 0;
+  line-height: normal;
+  position: absolute;
+  text-align: center;
+  top: 78px;
+  white-space: nowrap;
+}
+
+.pending-requests .request-dropdown-container {
+  position: relative;
+  display: inline-block;
+}
+
+.pending-requests .request-dropdown {
+  -moz-appearance: none; /* Firefox */
+  -webkit-appearance: none; /* Safari and Chrome */
+  align-items: center;
+  appearance: none; /* Removes the default dropdown arrow in most modern browsers */
+  background: var(--op-off-white, #edeeee);
+  border-radius: 4px;
+  color: var(--op-black);
+  display: inline-flex;
+  font-family: "Roboto", Helvetica;
+  font-size: 16px;
+  font-weight: 500;
+  gap: 2px;
+  justify-content: center;
+  left: 56px;
+  letter-spacing: 0;
+  line-height: normal;
+  margin-top: -1px;
+  padding: 8px 20px 8px 8px;
+  position: relative;
+  text-align: center;
+  text-indent: 1px;
+  top: 23px;
+  white-space: nowrap;
+}
+
+.pending-requests .request-dropdown:hover {
+  cursor: pointer;
+}
+
+.pending-requests .swm-icons-outline-chevron-down-small {
+  height: 16px !important;
+  width: 16px !important;
+  position: absolute;
+  right: -45px; /* Adjust this as needed */
+  transform: translateY(-20%); /* Centers the SVG icon vertically */
+  pointer-events: none; /* Ensures the SVG doesn't block the dropdown from being clickable */
+}
+
+.pending-requests .search {
+  height: 24px !important;
+  left: 320px !important;
+  position: absolute !important;
+  top: 29px !important;
+  width: 24px !important;
+}
+
+.pending-requests .overlap-group {
+  height: 197px;
+  left: 0;
+  position: absolute;
+  top: 507px;
+  width: 100%;
+}
+
+.pending-requests .make-a-request {
+  align-items: center;
+  display: inline-flex;
+  gap: 4px;
+  height: 40px;
+  justify-content: center;
+  padding: 0px 12px;
+  position: fixed; /* Changed from absolute to fixed */
+  border-radius: 8px;
+  background: linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.88) 0%,
+      rgba(255, 255, 255, 0.88) 100%
+    ),
+    #0396a6;
+  box-shadow: 0px 4px 8px 0px rgba(20, 35, 38, 0.16);
+  bottom: 24px;
+  right: 24px; /* Added to position the button in the bottom right corner */
+  left: auto; /* Override the previous left property */
+  position: absolute;
+}
+
+.pending-requests .make-a-request:hover {
+  background-color: #ffffff;
+  box-shadow: 0px 4px 8px #13222629;
+}
+
+.pending-requests .text-wrapper-20 {
+  color: var(--op-teal);
+  font-family: "Roboto", Helvetica;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 21px;
+  position: relative;
+  text-align: right;
+  white-space: nowrap;
+  width: fit-content;
+}
+
+.pending-requests .filter-instance {
+  height: 24px !important;
+  left: 280px !important;
+  position: absolute !important;
+  top: 29px !important;
+  width: 24px !important;
+}
+
+.pending-requests .menu-instance {
+  height: 24px !important;
+  left: 16px !important;
+  position: absolute !important;
+  top: 29px !important;
+  width: 24px !important;
+}
+
+.pending-requests .overlap {
+  height: 392px;
+  left: 0;
+  position: absolute;
+  top: 114px;
+  width: 100%;
+}
+
+.pending-requests .request-w-optional-pic-private {
+  left: 0 !important;
+  position: absolute !important;
+  top: 195px !important;
+}
