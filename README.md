@@ -1,10 +1,8 @@
-# PB App
+# Community Mate
 
-Take-home technical exercise for a Prototyping Engineer role.
+A prototype from 2023.
 
 A participatory budgeting app where community members submit, discuss, and upvote budget requests. The most-supported requests surface to the top for project proposals.
-
-**Company:** [Superpowered](https://superpowered.me)
 
 ## Features
 
